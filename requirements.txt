@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+mediapipe
+numpy
+torch
+torchvision
+torchaudio
+pillow
+tqdm
+openai-whisper
